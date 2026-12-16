@@ -1,6 +1,12 @@
-import streamlit as st
+import sys
 from pathlib import Path
 
+import streamlit as st
+
+# app_pages 안의 화면들이 바깥의 utils.py를 찾을 수 있게 해요 (인터넷에 올렸을 때 필요)
+BASE_DIR = Path(__file__).parent
+if str(BASE_DIR) not in sys.path:
+    sys.path.insert(0, str(BASE_DIR))
 # ── 1. 웹사이트 기본 설정 ──────────────────────────────
 st.set_page_config(page_title="효모실험실", page_icon="🧫", layout="wide")
 
