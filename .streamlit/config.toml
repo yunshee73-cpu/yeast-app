@@ -1,0 +1,14 @@
+[theme]
+base = "light"
+primaryColor = "#0F6B5C"
+backgroundColor = "#F5F6F2"
+secondaryBackgroundColor = "#ECEFEA"
+textColor = "#15201C"
+borderColor = "#E2E6E1"
+linkColor = "#0F6B5C"
+baseRadius = "0.75rem"
+font = "Pretendard, 'Malgun Gothic', sans-serif"
+headingFont = "Pretendard, 'Malgun Gothic', sans-serif"
+
+[client]
+toolbarMode = "minimal"
