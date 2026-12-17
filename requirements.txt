@@ -1,5 +1,6 @@
-streamlit
+streamlit>=1.49
 pandas
+numpy
 scipy
 plotly
 openpyxl
